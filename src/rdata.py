@@ -1,0 +1,3 @@
+  --bsq /Volumes/ssd/user/HSID/Chikusei/Chikusei_ENVI/HyperspecVNIR_Chikusei_20140729.bsq \
+  --hdr /Volumes/ssd/user/HSID/Chikusei/Chikusei_ENVI/HyperspecVNIR_Chikusei_20140729.hdr \
+  --band 60

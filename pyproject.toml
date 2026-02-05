@@ -1,0 +1,13 @@
+[project]
+name = "treat-envi"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "argparse",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.2",
+    "pathlib>=1.0.1",
+    "typing>=3.10.0.0",
+]
